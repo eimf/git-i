@@ -5,7 +5,9 @@ This repository contains Git for Windows installers for offline installation at 
 ## Using winget tool
 
 Install winget tool if you don't already have it, then type this command in command prompt or Powershell.
+```sh
 winget install --id Git.Git -e --source winget
+```
 
 ## Files Included
 
